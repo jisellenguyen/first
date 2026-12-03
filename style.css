@@ -1,23 +1,44 @@
 html, body {
-  margin: auto;
+  background-image: url("images/gingham.png");
+  background-size: cover;
+  background-attachment: fixed;
+  margin: 0;
   padding: 0;
   font-family: 'Cherry Cream Soda', cursive;
   font-size: 20px;
-  width: 1000px;
 }
 
 header {
   text-align: center;
 }
 
-.main_body{
-  background-color: lightpink;
-}
-
-
 h1, h2, h3, h4, h5, h6 {
   font-family: 'Purple Purse', cursive;
 }
+
+h1{
+    background-color:plum;
+}
+
+.content{
+  background-image: linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.25)), url("images/paper.png");
+  background-size: cover;
+  width: 80%;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 50px 60px;
+
+
+}
+
+
+.div1{
+  background-color: rebeccapurple;
+  padding: 40px;
+  display: flex;
+}
+
+
 
 canvas {
   display: block;
@@ -32,19 +53,9 @@ p{
   text-align: center;
   padding: 40px;
   height: auto;
-  <!-- text-decoration: underline dashed; -->
+  /* text-decoration: underline dashed; */
 }
 
-.div1{
-  background-color: rebeccapurple;
-  padding: 40px;
-  display: flex;
-}
-
-
-h1{
-    background-color:plum;
-}
 
   .another_header{
   background-color:lightsalmon;
