@@ -1,39 +1,185 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/p5.sound@0.4.2/dist/p5.sound.min.js"></script>
-    
-    
-    
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <meta charset="utf-8" />
+<head>
+  <meta charset="UTF-8">
+  <title>Sugar Place</title>
+</head>
+<body>
 
-    <style>
-      body {
-        background-color:darkmagenta
-    }
-   
-    </style>
+  <!-- ============ HEADER / SHOP SIGN ============ -->
+  <h1>SUGAR PLACE</h1>
+  <p>a bakery, a birthday, and a game I played when I was little</p>
 
-  </head>
-  <body>
-    <h1>hi this is my website</h1>
-    <h2 style="color:white;">hi this is my subheading</h2>
-    <h5>hi this is a little baby subheading</h5>
-    <main></main>
-    <!-- a can be used to navigate to other websites or html files! -->
-    <a href="/art.html">This is my art site!</a>
-    <p>hi this is text on my website :3 hello hi this is text on my website :3 i am jis :3 hi this is text on my website text text text hi this is text on my website :3</p>
-    <script src="sketch.js"></script>
-    <div>
-      <img src = "Assets/mordetwi.png" alt = "can we pretend that airplanes in the night sky like shooting stars" ></img>
-    </div>
-    <ol>My fav foods
-      <li>poptart</li>
-      <li>pizza</li>
-      <li>potato</li>
+  <!-- the shop sign image goes here -->
+  <img src="images/sign.png" alt="Sugar Place shop sign">
+
+  <!-- ============ NAVIGATION ============ -->
+  <!-- in the final site these become the buildings you click -->
+  <nav>
+    <ul>
+      <li><a href="#game">The Bakery (play the game)</a></li>
+      <li><a href="#archive">The Cake Archive</a></li>
+      <li><a href="#recipes">Mom's Recipes</a></li>
+      <li><a href="#radio">The Kitchen Radio</a></li>
+      <li><a href="#guestbook">Guestbook</a></li>
+    </ul>
+  </nav>
+
+  <hr>
+
+  <!-- ============ THE SCENE ============ -->
+  <!-- these are the clickable buildings on the landing page -->
+  <section id="scene">
+    <h2>The Street</h2>
+
+    <a href="#game"><img src="images/bakery.png" alt="The bakery"></a>
+    <a href="#archive"><img src="images/house.png" alt="The cake archive"></a>
+    <a href="#recipes"><img src="images/kitchen.png" alt="Mom's kitchen"></a>
+
+    <img src="images/cloud.png" alt="">
+    <img src="images/tree.png" alt="">
+    <img src="images/fence.png" alt="">
+  </section>
+
+  <hr>
+
+  <!-- ============ THE GAME ============ -->
+  <section id="game">
+    <h2>The Bakery</h2>
+    <p>Three games. Pick one.</p>
+
+    <!-- the p5 sketch gets embedded here -->
+    <div id="p5-container"></div>
+
+    <h3>Candles</h3>
+    <p>Blow out candles. Whoever blows out the last one loses.</p>
+
+    <h3>The Order</h3>
+    <p>Find the cake that matches the ticket before the timer runs out.</p>
+
+    <h3>Box Shuffle</h3>
+    <p>Watch the boxes. Remember which one the cake is under.</p>
+  </section>
+
+  <hr>
+
+  <!-- ============ CAKE ARCHIVE ============ -->
+  <section id="archive">
+    <h2>The Cake Archive</h2>
+    <p>Every birthday cake my mom made me, as far back as there are pictures.</p>
+
+    <figure>
+      <img src="images/cake-2008.jpg" alt="Birthday cake, 2008">
+      <figcaption>
+        <h3>2008 — [theme]</h3>
+        <p>[a paragraph about this cake: what the theme was, who helped decorate, what you remember]</p>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/cake-2010.jpg" alt="Birthday cake, 2010">
+      <figcaption>
+        <h3>2010 — [theme]</h3>
+        <p>[paragraph]</p>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="images/cake-2012.jpg" alt="Birthday cake, 2012">
+      <figcaption>
+        <h3>2012 — [theme]</h3>
+        <p>[paragraph]</p>
+      </figcaption>
+    </figure>
+
+    <!-- add one figure per cake -->
+  </section>
+
+  <hr>
+
+  <!-- ============ RECIPES ============ -->
+  <section id="recipes">
+    <h2>Mom's Recipes</h2>
+    <p>Typed out the way she gives them, which is to say not very precisely.</p>
+
+    <h3>Banana Bread</h3>
+    <ul>
+      <li>[ingredient]</li>
+      <li>[ingredient]</li>
+      <li>[ingredient]</li>
+    </ul>
+    <ol>
+      <li>[step]</li>
+      <li>[step]</li>
     </ol>
-  <iframe width="560" height="315" src="https://www.youtube.com/embed/ERwHvwsGFoE?si=pnQJrF0tgRLlejKb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-  </body>
+
+    <h3>[Second recipe]</h3>
+    <ul>
+      <li>[ingredient]</li>
+    </ul>
+    <ol>
+      <li>[step]</li>
+    </ol>
+  </section>
+
+  <hr>
+
+  <!-- ============ AUDIO ============ -->
+  <section id="radio">
+    <h2>The Kitchen Radio</h2>
+    <p>[what was playing, or the sound of the kitchen]</p>
+
+    <audio controls src="audio/kitchen.mp3">
+      Your browser does not support audio.
+    </audio>
+  </section>
+
+  <hr>
+
+  <!-- ============ GUESTBOOK ============ -->
+  <section id="guestbook">
+    <h2>Guestbook</h2>
+    <p>Sign my guestbook!!! (it does not actually work)</p>
+
+    <ul>
+      <li><strong>sugarfan2004</strong> — this site is so cute!!!! <em>11/14/04</em></li>
+      <li><strong>cakeboss99</strong> — how do you win candles <em>11/16/04</em></li>
+      <li><strong>[name]</strong> — [message] <em>[date]</em></li>
+    </ul>
+
+    <!-- a fake form, for looks -->
+    <form>
+      <label for="gname">Name:</label>
+      <input type="text" id="gname">
+
+      <label for="gmsg">Message:</label>
+      <textarea id="gmsg"></textarea>
+
+      <button type="button">SIGN!</button>
+    </form>
+  </section>
+
+  <hr>
+
+  <!-- ============ WEBRING + FOOTER ============ -->
+  <footer>
+    <h2>Game Ring</h2>
+    <p>
+      <a href="[previous site url]">&lt; PREVIOUS</a>
+      <a href="[ring hub url]">RING HUB</a>
+      <a href="[next site url]">NEXT &gt;</a>
+    </p>
+
+    <!-- 2004 furniture -->
+    <p>You are visitor number <strong>000127</strong></p>
+    <img src="images/under-construction.gif" alt="Under construction">
+    <p>Best viewed in Internet Explorer at 800x600</p>
+    <p>Made by Jiselle, 2026</p>
+  </footer>
+
+  <!-- p5 goes at the bottom so the page loads first -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.0/p5.min.js"></script>
+  <script src="sketch.js"></script>
+
+</body>
 </html>
